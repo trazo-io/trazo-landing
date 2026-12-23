@@ -31,7 +31,8 @@ import { CogProMigrationSteps } from "@/components/cog-pro-migration-steps";
  *     needs them should not migrate here expecting them.
  *   - 2026-12-23: every date on the page carries its year and no sentence counts down to it, so
  *     the page reads the same the week before the shutdown and the month after. The signup-page
- *     quote was read again that day. OCCSP: 91 FR 83966 (December 21, 2026, effective that day)
+ *     quote was read again that day. The page says "will cease service on", their words, and
+ *     never "last day of service": whether December 31 itself is a working day is not stated. OCCSP: 91 FR 83966 (December 21, 2026, effective that day)
  *     moved the 2025 and 2026 program-year deadline from December 31, 2026 to March 31, 2027.
  */
 
@@ -41,10 +42,10 @@ export const metadata: Metadata = {
   // landing place before Dec 31.
   title: "COG Pro Alternative: Move Your Organic Records | Trazo",
   description:
-    "COG Pro's last day of service: December 31, 2026. Export your records, compare alternatives, and bring your export into Trazo with us, at no cost.",
+    "COG Pro announced it will cease service on December 31, 2026. Export your records, compare alternatives, and bring your export into Trazo with us, at no cost.",
   alternates: { canonical: "https://www.trazo.io/cog-pro-migration" },
   openGraph: {
-    title: "COG Pro: last day of service December 31, 2026",
+    title: "COG Pro: end of service announced for December 31, 2026",
     description:
       "A migration checklist for organic growers, and a hands-on import of your COG Pro CSV export, your spreadsheet or your binder photos into Trazo, at no cost.",
     url: "./",
@@ -84,16 +85,17 @@ export default function CogProMigrationPage() {
           <header className="mb-12">
             <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-amber-500/40 bg-amber-500/10 px-3 py-1 text-sm font-medium text-amber-700 dark:text-amber-400">
               <AlertTriangle className="h-4 w-4" aria-hidden="true" />
-              Last day of service: December 31, 2026
+              Announced end of service: December 31, 2026
             </div>
             <h1 className="text-balance text-4xl font-bold tracking-tight text-foreground md:text-5xl">
               Leaving COG Pro: how to move your organic records
             </h1>
             <p className="mt-5 text-lg leading-[1.8] text-muted-foreground">
-              COG Pro&apos;s last day of service is December 31, 2026. If your
-              organic records are in it, export them before that day. This
-              guide explains what was announced, what to do first, and how to
-              choose a replacement, including the parts Trazo does not cover.
+              COG Pro announced that it will cease service on December 31,
+              2026. If your organic records are in it, export them before that
+              date. This guide explains what was announced, what to do first,
+              and how to choose a replacement, including the parts Trazo does
+              not cover.
             </p>
           </header>
 
@@ -217,9 +219,10 @@ export default function CogProMigrationPage() {
                   <strong className="text-foreground">
                     December 31, 2026
                   </strong>
-                  : COG Pro&apos;s last day of service. It was also the USDA
-                  Organic Certification Cost Share Program (OCCSP) application
-                  deadline for the 2025 and 2026 program years, until a rule
+                  : the date COG Pro announced for the end of its service. It
+                  was also the USDA Organic Certification Cost Share Program
+                  (OCCSP) application deadline for the 2025 and 2026 program
+                  years, until a rule
                   published December 21, 2026 moved that to March 31, 2027 at
                   FSA county offices (a state agency may close earlier). The
                   program reimburses up to 75% of your certification costs,

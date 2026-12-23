@@ -320,11 +320,11 @@ const RULES = [
   {
     name: "COG Pro shutdown as a countdown",
     reason:
-      "COG Pro's last day of service is December 31, 2026. Copy that counts down to it (is closing, is shutting down, ends Dec 31, by Dec 31, before December 31?) is false the next morning. State the date with its year and count down to nothing. The body of the August 2026 blog post keeps its own tense: it is a dated article.",
+      "COG Pro's signup page says the service will cease on December 31, 2026. Copy that counts down to that date (is closing, is shutting down, ends Dec 31, by Dec 31, before December 31?) goes false once it passes. State the date with its year and count down to nothing.",
     find: (text) =>
       [
         ...text.matchAll(
-          /COG Pro is closing|COG Pro is shutting down|COG Pro shuts down|COG Pro ends Dec|Records by Dec 31|COG Pro stops service|Deadline: December 31, 2026|COG Pro before December 31|before the end of the year/gi,
+          /COG Pro is closing|COG Pro is shutting down|COG Pro shuts down|COG Pro ends Dec|Records by Dec 31|COG Pro stops service|Deadline: December 31, 2026|COG Pro before December 31|export them before the end of the year/gi,
         ),
       ].map((m) => m.index),
     skipComments: true,

@@ -9,6 +9,13 @@ export interface BlogPost {
    * which is what BlogPosting was doing on all five posts.
    */
   datePublishedISO: string;
+  /**
+   * Set both when the BODY of a post changes after publication. `dateModifiedISO` feeds
+   * schema.org `dateModified`, og `modifiedTime` and the sitemap; `updated` is the display
+   * string printed beside the publication date. Leave both out otherwise.
+   */
+  dateModifiedISO?: string;
+  updated?: string;
   title: string;
   /**
    * Search-result title, used verbatim (no suffix added). Set it when `title` + " | Trazo"
@@ -381,9 +388,9 @@ export const posts: BlogPost[] = [
       "The COG Pro Shutdown: A Migration Checklist for Organic Growers",
     seoTitle: "COG Pro Shutdown: Export Your Records | Trazo",
     excerpt:
-      "COG Pro announced December 31, 2026 as its last day of service. Here's the export checklist, the field-mapping guide, and the vendor questions to ask before your organic records disappear along with the software.",
+      "COG Pro announced it will cease service on December 31, 2026. Here's the export checklist, the field-mapping guide, and the vendor questions to ask before your organic records disappear along with the software.",
     metaDescription:
-      "COG Pro's last day of service: December 31, 2026, GAP Pro too. What to export, how far back to go (five years) and what to ask before you pick a replacement.",
+      "COG Pro set December 31, 2026 as its end of service, GAP Pro too. What to export, how far back to go (five years) and what to ask before you pick a replacement.",
     // 2026-12-23: title, seoTitle, excerpt, metaDescription and the cta heading name the date
     // without counting down to it. They are read on the home grid and in search results, away
     // from the article. The body below is the August article and keeps its tense.
@@ -475,6 +482,9 @@ export const posts: BlogPost[] = [
     category: "Guides",
     date: "August 9, 2026",
     datePublishedISO: "2026-08-09",
+    // The OCCSP section and the December checklist line carry the December 21, 2026 rule.
+    dateModifiedISO: "2026-12-23",
+    updated: "December 23, 2026",
     readTime: "6 min read",
     title:
       "The Organic Renewal-Season Calendar: Every Deadline From October to April",

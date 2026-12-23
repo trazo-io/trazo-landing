@@ -8,7 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // freshness hint the renewal-season posts actually have.
   const blogEntries = posts.map((post) => ({
     url: `https://www.trazo.io/blog/${post.slug}`,
-    lastModified: new Date(post.datePublishedISO),
+    lastModified: new Date(post.dateModifiedISO ?? post.datePublishedISO),
     changeFrequency: "monthly" as const,
     priority: 0.6,
   }));

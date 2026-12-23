@@ -45,6 +45,7 @@ export async function generateMetadata({
       url: `/blog/${post.slug}`,
       type: "article",
       publishedTime: post.datePublishedISO,
+      modifiedTime: post.dateModifiedISO,
       images: [{ url: post.image, alt: post.title }],
     },
   }
@@ -74,7 +75,7 @@ export default async function BlogDetailPage({
     image: `https://www.trazo.io${post.image}`,
     // ISO 8601, not the display string — schema.org types these as Date.
     datePublished: post.datePublishedISO,
-    dateModified: post.datePublishedISO,
+    dateModified: post.dateModifiedISO ?? post.datePublishedISO,
     author: {
       '@type': 'Person',
       name: 'Oscar Munoz',
@@ -148,6 +149,7 @@ export default async function BlogDetailPage({
                     <Calendar size={13} />
                     {post.date}
                   </span>
+                  {post.updated && <span>Updated {post.updated}</span>}
                   <span className="flex items-center gap-1">
                     <Clock size={13} />
                     {post.readTime}
