@@ -17,6 +17,11 @@ import { CalendarClock } from "lucide-react"
  * 2025-10-29 for the 2026 cycle), so it now reads "early November" with the year stated. MOSA is
  * left out because it publishes two conflicting deadlines; add it back only once one is confirmed.
  *
+ * 2026-12-23: the OCCSP row said December 31, 2026 for the 2025 and 2026 program years. A final
+ * rule (91 FR 83966, December 21, 2026, effective that day) moved it to March 31, 2027 at FSA
+ * county offices; a state agency may set an earlier date. The row now sits below the annual
+ * updates so the list stays in date order, and it no longer mentions COG Pro.
+ *
  * The Common OSP paragraph uses the only permitted claim shape: USDA posted an OPTIONAL standard,
  * adoption is each certifier's decision, so we say "if your certifier adopts it — ask them" and
  * never "your certifier is moving to it."
@@ -30,16 +35,16 @@ const milestones = [
       "CCOF renewal packages arrive in early November (November 3 in 2025). Oregon Tilth posts renewal forms at the start of November, and for OTCO the renewal application is the OSP update.",
   },
   {
-    when: "December 31",
-    what: "OCCSP application deadline",
-    detail:
-      "The USDA Organic Certification Cost Share Program reimburses up to 75% of your certification costs, capped at $750 per scope. The July 2026 rule put the 2025 and 2026 program years (fees paid October 1, 2024 through September 30, 2026) on the same December 31, 2026 deadline, so two years can be claimed at once. Same day COG Pro stops service.",
-  },
-  {
     when: "January – April",
     what: "Annual updates are due",
     detail:
       "CCOF January 1 · Oregon Tilth January 1 or April 1 (assigned by Tilth) · PCO January 15 · OEFFA February 15 · NOFA-NY February 28 · WSDA March 1.",
+  },
+  {
+    when: "March 31, 2027",
+    what: "OCCSP application deadline for 2025 and 2026",
+    detail:
+      "The USDA Organic Certification Cost Share Program reimburses up to 75% of your certification costs, capped at $750 per scope. For the 2025 and 2026 program years (fees paid October 1, 2024 through September 30, 2026) the deadline was December 31, 2026 until a rule published December 21, 2026 moved it to March 31, 2027 at FSA county offices, so both years can still be claimed at once. A state agency may close earlier: ask yours. From the 2027 program year on, the deadline is December 31 after the program year ends.",
   },
   {
     when: "April – November",

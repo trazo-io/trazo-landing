@@ -71,14 +71,18 @@ export function Navbar() {
           2026-10-02: WSDA leads and CCOF is out of the strip. Outreach goes WA first and
           CCOF last (CCOF and NFC cover Quick Organics for their growers), so a CCOF date
           on every page pointed the reader we are not courting at the window we skip.
-          MAINTENANCE: this copy is true through Dec 31, 2026. After the COG Pro
-          sunset passes, swap the third fact for the next real deadline
-          (OCCSP Dec 31 → certifier due dates Jan–Apr) or remove the strip. */}
+          2026-12-23: the third fact was "COG Pro ends Dec 31, 2026", true only
+          until that day, so it is gone. The cost-share deadline (now March 31,
+          2027) is deliberately not its replacement: beside this link it would
+          read as if cost share paid for software, and it pays certification
+          fees only.
+          MAINTENANCE: these are 2027 certifier due dates. After April 1, 2027
+          they have all passed: replace them or remove the strip. */}
       <div className="bg-primary text-primary-foreground">
         <div className="mx-auto flex max-w-7xl items-center justify-center gap-2 px-4 py-1.5 text-center text-xs font-medium sm:text-sm">
-          <span className="hidden sm:inline">Renewal season is coming:</span>
+          <span className="hidden sm:inline">Renewal dates:</span>
           <span>
-            WSDA due March 1 · Oregon Tilth Jan 1 or Apr 1 · COG Pro ends Dec 31, 2026
+            WSDA due March 1 · Oregon Tilth Jan 1 or Apr 1
           </span>
           <Link
             href="/cog-pro-migration"
