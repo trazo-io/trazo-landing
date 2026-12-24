@@ -304,6 +304,31 @@ const RULES = [
     find: (text) => [...text.matchAll(/\bfuzzy\b/gi)].map((m) => m.index),
     skipComments: true,
   },
+  // Added 2026-12-23, after a check of dated claims against the Federal Register and cog-pro.com.
+  {
+    name: "OCCSP deadline of December 31, 2026 for the 2025 and 2026 program years",
+    reason:
+      "91 FR 83966 (December 21, 2026, effective that day) moved the 2025 and 2026 program-year deadline to March 31, 2027 at FSA county offices; a state agency may close earlier. December 31 after the program year ends is the deadline again from the 2027 program year on, so say which program year a date belongs to.",
+    find: (text) =>
+      [
+        ...text.matchAll(
+          /same December 31, 2026 deadline|OCCSP\) application deadline falls|December 31: OCCSP|when: "December 31", what: "OCCSP/g,
+        ),
+      ].map((m) => m.index),
+    skipComments: true,
+  },
+  {
+    name: "COG Pro shutdown as a countdown",
+    reason:
+      "COG Pro's signup page says the service will cease on December 31, 2026. Copy that counts down to that date (is closing, is shutting down, ends Dec 31, by Dec 31, before December 31?) goes false once it passes. State the date with its year and count down to nothing.",
+    find: (text) =>
+      [
+        ...text.matchAll(
+          /COG Pro is closing|COG Pro is shutting down|COG Pro shuts down|COG Pro ends Dec|Records by Dec 31|COG Pro stops service|Deadline: December 31, 2026|COG Pro before December 31|export them before the end of the year/gi,
+        ),
+      ].map((m) => m.index),
+    skipComments: true,
+  },
 ];
 
 /** True when raw[index] sits inside a // line comment or a /* block comment *\/. */

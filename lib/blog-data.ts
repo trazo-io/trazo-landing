@@ -9,6 +9,13 @@ export interface BlogPost {
    * which is what BlogPosting was doing on all five posts.
    */
   datePublishedISO: string;
+  /**
+   * Set both when the BODY of a post changes after publication. `dateModifiedISO` feeds
+   * schema.org `dateModified`, og `modifiedTime` and the sitemap; `updated` is the display
+   * string printed beside the publication date. Leave both out otherwise.
+   */
+  dateModifiedISO?: string;
+  updated?: string;
   title: string;
   /**
    * Search-result title, used verbatim (no suffix added). Set it when `title` + " | Trazo"
@@ -378,15 +385,18 @@ export const posts: BlogPost[] = [
     datePublishedISO: "2026-08-09",
     readTime: "6 min read",
     title:
-      "COG Pro Is Shutting Down: A Migration Checklist for Organic Growers",
-    seoTitle: "COG Pro Shuts Down Dec 31: Export Your Records | Trazo",
+      "The COG Pro Shutdown: A Migration Checklist for Organic Growers",
+    seoTitle: "COG Pro Shutdown: Export Your Records | Trazo",
     excerpt:
-      "COG Pro has announced it will end service December 31, 2026. Here's the export checklist, the field-mapping guide, and the vendor questions to ask before your organic records disappear along with the software.",
+      "COG Pro announced it will cease service on December 31, 2026. Here's the export checklist, the field-mapping guide, and the vendor questions to ask before your organic records disappear along with the software.",
     metaDescription:
-      "COG Pro is shutting down December 31, 2026, GAP Pro too. What to export, how far back to go (five years) and what to ask before you pick a replacement.",
+      "COG Pro set December 31, 2026 as its end of service, GAP Pro too. What to export, how far back to go (five years) and what to ask before you pick a replacement.",
+    // 2026-12-23: title, seoTitle, excerpt, metaDescription and the cta heading name the date
+    // without counting down to it. They are read on the home grid and in search results, away
+    // from the article. The body below is the August article and keeps its tense.
     // The offer as /cog-pro-migration states it ("The offer" section). Keep the two in step.
     cta: {
-      heading: "Moving off COG Pro before December 31?",
+      heading: "Moving off COG Pro?",
       body: "Send us your COG Pro export, a spreadsheet or photos of your binder pages, and we bring them into a Trazo account with you, at no cost and without a card on file.",
       href: "/cog-pro-migration",
       label: "How the move works",
@@ -472,6 +482,9 @@ export const posts: BlogPost[] = [
     category: "Guides",
     date: "August 9, 2026",
     datePublishedISO: "2026-08-09",
+    // The OCCSP section and the December checklist line carry the December 21, 2026 rule.
+    dateModifiedISO: "2026-12-23",
+    updated: "December 23, 2026",
     readTime: "6 min read",
     title:
       "The Organic Renewal-Season Calendar: Every Deadline From October to April",
@@ -503,9 +516,9 @@ export const posts: BlogPost[] = [
 
 <p>If part of your fall task list also includes moving off a shutting-down platform, do that now too. See our <a href="/blog/cog-pro-shutting-down-migration-guide">COG Pro migration checklist</a> if that applies to your farm. Every week you wait after harvest, the details get fuzzier and the crew members who applied a given input are more likely to have moved on to another job.</p>
 
-<h2>December 31: OCCSP Cost-Share Deadline</h2>
+<h2>OCCSP Cost-Share Deadline: March 31, 2027 for 2025 and 2026</h2>
 
-<p>The Organic Certification Cost Share Program (OCCSP), administered through USDA's Farm Service Agency, reimburses eligible organic operations for a portion of certification costs, historically up to 75 percent of costs with a cap of $750 per certification scope. Applications have typically been due December 31. Because program terms, caps, and deadlines can change year to year, verify current-year terms and the application window directly with your local FSA office before you count on a specific figure.</p>
+<p>The Organic Certification Cost Share Program (OCCSP), administered through USDA's Farm Service Agency, reimburses eligible organic operations for a portion of certification costs, historically up to 75 percent of costs with a cap of $750 per certification scope. Applications have typically been due December 31. For the 2025 and 2026 program years, a rule published December 21, 2026 moved the deadline at FSA county offices to March 31, 2027; a state agency may close earlier. Because program terms, caps, and deadlines can change year to year, verify current-year terms and the application window directly with your local FSA office before you count on a specific figure.</p>
 
 <p>To apply, you will generally need proof of certification costs paid during the program year, so keep your certifier invoices on hand as you move through the fall.</p>
 
@@ -546,7 +559,7 @@ export const posts: BlogPost[] = [
 <ol>
 <li><strong>October:</strong> Reconcile harvest and sales. Close out chemical and input logs for the season. Attach receipts.</li>
 <li><strong>November:</strong> Gather receipts and invoices for OCCSP. If your certifier's window opens this month (CCOF's renewal packages arrived November 3 in 2025), start your annual update early rather than waiting for the deadline.</li>
-<li><strong>December:</strong> Submit your OCCSP cost-share application before December 31. Finish any outstanding OSP updates.</li>
+<li><strong>December:</strong> Submit your OCCSP cost-share application before December 31, the usual deadline (for the 2025 and 2026 program years it is now March 31, 2027). Finish any outstanding OSP updates.</li>
 <li><strong>January:</strong> Submit your annual update by your certifier's deadline. Pull your five-year record archive together in case an inspection is scheduled early in the year.</li>
 <li><strong>February:</strong> OEFFA (February 15) and NOFA-NY (February 28) have typically fallen here. Catch up on anything still outstanding from January.</li>
 <li><strong>March:</strong> WSDA&rsquo;s annual update has typically been due March 1. If WSDA certifies you, this is your date.</li>

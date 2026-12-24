@@ -29,18 +29,23 @@ import { CogProMigrationSteps } from "@/components/cog-pro-migration-steps";
  *   - No price-outcome promises, no "verified" claims, no implied third-party endorsement.
  *   - Livestock and GAP are conceded explicitly — Trazo does not do them, and a grower who
  *     needs them should not migrate here expecting them.
+ *   - 2026-12-23: every date on the page carries its year and no sentence counts down to it, so
+ *     the page reads the same the week before the shutdown and the month after. The signup-page
+ *     quote was read again that day. The page says "will cease service on", their words, and
+ *     never "last day of service": whether December 31 itself is a working day is not stated. OCCSP: 91 FR 83966 (December 21, 2026, effective that day)
+ *     moved the 2025 and 2026 program-year deadline from December 31, 2026 to March 31, 2027.
  */
 
 export const metadata: Metadata = {
   // 2026-10-08: leads with "COG Pro Alternative", the phrase a displaced subscriber types.
   // COG Pro still ranks #2 for "organic certification software"; its searchers need a
   // landing place before Dec 31.
-  title: "COG Pro Alternative: Move Your Records by Dec 31 | Trazo",
+  title: "COG Pro Alternative: Move Your Organic Records | Trazo",
   description:
-    "COG Pro stops service December 31, 2026. Export your records before the deadline, compare alternatives, and bring your export into Trazo with us, at no cost.",
+    "COG Pro announced it will cease service on December 31, 2026. Export your records, compare alternatives, and bring your export into Trazo with us, at no cost.",
   alternates: { canonical: "https://www.trazo.io/cog-pro-migration" },
   openGraph: {
-    title: "COG Pro is closing December 31, 2026",
+    title: "COG Pro: end of service announced for December 31, 2026",
     description:
       "A migration checklist for organic growers, and a hands-on import of your COG Pro CSV export, your spreadsheet or your binder photos into Trazo, at no cost.",
     url: "./",
@@ -80,16 +85,17 @@ export default function CogProMigrationPage() {
           <header className="mb-12">
             <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-amber-500/40 bg-amber-500/10 px-3 py-1 text-sm font-medium text-amber-700 dark:text-amber-400">
               <AlertTriangle className="h-4 w-4" aria-hidden="true" />
-              Deadline: December 31, 2026
+              Announced end of service: December 31, 2026
             </div>
             <h1 className="text-balance text-4xl font-bold tracking-tight text-foreground md:text-5xl">
-              COG Pro is closing. Here is how to move your organic records.
+              Leaving COG Pro: how to move your organic records
             </h1>
             <p className="mt-5 text-lg leading-[1.8] text-muted-foreground">
-              If you keep your organic records in COG Pro, you need to export
-              them before the end of the year. This guide explains what was
-              announced, what to do first, and how to choose a replacement,
-              including the parts Trazo does not cover.
+              COG Pro announced that it will cease service on December 31,
+              2026. If your organic records are in it, export them before that
+              date. This guide explains what was announced, what to do first,
+              and how to choose a replacement, including the parts Trazo does
+              not cover.
             </p>
           </header>
 
@@ -121,15 +127,16 @@ export default function CogProMigrationPage() {
                 >
                   their signup page
                 </a>
-                . Check it yourself before making decisions.
+                , where it still stood on December 23, 2026. Check it yourself
+                before making decisions.
               </p>
               <p className="mt-3 leading-[1.8]">
                 We also asked COG Pro two questions directly. Their support team
-                answered by email on November 1, 2026: the export functions keep
-                working through December 31, and GAP Pro, their food-safety
-                recordkeeping, goes offline at the same time. Neither point
-                appears on their website, so read it as their answer to us, not
-                a public notice.
+                answered by email on November 1, 2026: the export functions
+                would keep working through December 31, and GAP Pro, their
+                food-safety recordkeeping, would go offline the same day.
+                Neither point appears on their website, so read it as their
+                answer to us, not a public notice.
               </p>
             </section>
 
@@ -168,10 +175,13 @@ export default function CogProMigrationPage() {
                       inspector already saw.
                     </p>
                     <p className="mt-2 leading-[1.8]">
-                      COG Pro told us export keeps working through December 31.
-                      Do it now anyway, while there is still time to fix a file
-                      that comes out wrong. If you used GAP Pro, export or print
-                      those records as well: it goes offline the same day.
+                      COG Pro told us export would keep working through
+                      December 31, 2026. Do not leave it for the last day: a
+                      file that comes out wrong takes time to fix. If you used
+                      GAP Pro, export or print those records as well: they told
+                      us it goes offline the same day. If that day has passed,
+                      write to COG Pro and ask what they can still send you. We
+                      do not know what stays reachable after the shutdown.
                     </p>
                   </div>
                 </div>
@@ -195,22 +205,28 @@ export default function CogProMigrationPage() {
                 Why the timing is awkward
               </h2>
               <p className="mt-3 leading-[1.8]">
-                The shutdown lands in the middle of certifier renewal season,
-                which is the worst possible overlap:
+                The shutdown date sits in the middle of certifier renewal
+                season:
               </p>
               <ul className="mt-4 space-y-3 leading-[1.8]">
                 <li>
                   <strong className="text-foreground">Early November</strong>:
                   renewal packets and annual-update forms go out. CCOF sent its
-                  renewal packages on November 3 last year; Oregon Tilth posts
+                  renewal packages on November 3 in 2025; Oregon Tilth posts
                   renewal forms at the start of November.
                 </li>
                 <li>
-                  <strong className="text-foreground">December 31</strong>: COG
-                  Pro stops. The same day the USDA Organic Certification Cost
-                  Share Program (OCCSP) application deadline falls, for
-                  reimbursement of up to 75% of your certification costs, capped
-                  at $750 per scope.
+                  <strong className="text-foreground">
+                    December 31, 2026
+                  </strong>
+                  : the date COG Pro announced for the end of its service. It
+                  was also the USDA Organic Certification Cost Share Program
+                  (OCCSP) application deadline for the 2025 and 2026 program
+                  years, until a rule
+                  published December 21, 2026 moved that to March 31, 2027 at
+                  FSA county offices (a state agency may close earlier). The
+                  program reimburses up to 75% of your certification costs,
+                  capped at $750 per scope.
                 </li>
                 <li>
                   <strong className="text-foreground">January–March</strong>:
@@ -219,9 +235,8 @@ export default function CogProMigrationPage() {
                 </li>
               </ul>
               <p className="mt-4 leading-[1.8]">
-                Practically: if you are going to move, moving in October or
-                November is much easier than moving in January with a deadline
-                on top of you.
+                Practically: if you are going to move, do it well ahead of your
+                own annual-update date, not in the week it is due.
               </p>
             </section>
 
@@ -247,9 +262,9 @@ export default function CogProMigrationPage() {
                 <li>
                   <strong className="text-foreground">Crops + GAP</strong>: GAP
                   is food safety, not organic certification, and it is a
-                  separate audit. Trazo does not replace a GAP module, and GAP
-                  Pro closes on December 31 too, so those records need their own
-                  new home.
+                  separate audit. Trazo does not replace a GAP module, and COG
+                  Pro told us GAP Pro goes offline on December 31, 2026 too, so
+                  those records need their own new home.
                 </li>
               </ul>
               <p className="mt-4 leading-[1.8]">
