@@ -22,6 +22,13 @@ import { CalendarClock } from "lucide-react"
  * county offices; a state agency may set an earlier date. The row now sits below the annual
  * updates so the list stays in date order, and it no longer mentions COG Pro.
  *
+ * 2026-12-31: the row gave the new deadline without the funding limit. 7 CFR 1417.9(d) (final
+ * rule, 91 FR 40859, 40864, July 6, 2026) says payments are first come, first served until all
+ * available funds are expended, and that an application received after they are expended will
+ * not be paid. Our reading: three more months to apply make that limit matter more, so the row
+ * states it and tells the grower to apply early. "Can still be claimed at once" became "you can
+ * still apply for both years": the December rule extends the time to apply, not payment.
+ *
  * The Common OSP paragraph uses the only permitted claim shape: USDA posted an OPTIONAL standard,
  * adoption is each certifier's decision, so we say "if your certifier adopts it — ask them" and
  * never "your certifier is moving to it."
@@ -44,7 +51,7 @@ const milestones = [
     when: "March 31, 2027",
     what: "OCCSP application deadline for 2025 and 2026",
     detail:
-      "The USDA Organic Certification Cost Share Program reimburses up to 75% of your certification costs, capped at $750 per scope. For the 2025 and 2026 program years (fees paid October 1, 2024 through September 30, 2026) the deadline was December 31, 2026 until a rule published December 21, 2026 moved it to March 31, 2027 at FSA county offices, so both years can still be claimed at once. A state agency may close earlier: ask yours. From the 2027 program year on, the deadline is December 31 after the program year ends.",
+      "The USDA Organic Certification Cost Share Program reimburses up to 75% of your certification costs, capped at $750 per scope. For the 2025 and 2026 program years (fees paid October 1, 2024 through September 30, 2026) the deadline was December 31, 2026 until a rule published December 21, 2026 moved it to March 31, 2027 at FSA county offices, so you can still apply for both years. A state agency may close earlier: ask yours. Payments are first come, first served until the available funds are spent. An application received after the funds are spent is not paid, even if it arrives before the deadline, so apply early. From the 2027 program year on, the deadline is December 31 after the program year ends.",
   },
   {
     when: "April – November",

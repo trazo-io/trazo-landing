@@ -34,6 +34,10 @@ import { CogProMigrationSteps } from "@/components/cog-pro-migration-steps";
  *     quote was read again that day. The page says "will cease service on", their words, and
  *     never "last day of service": whether December 31 itself is a working day is not stated. OCCSP: 91 FR 83966 (December 21, 2026, effective that day)
  *     moved the 2025 and 2026 program-year deadline from December 31, 2026 to March 31, 2027.
+ *   - 2026-12-31: OCCSP payments are first come, first served until all available funds are
+ *     expended, and an application received after they are expended is not paid (7 CFR
+ *     1417.9(d); final rule 91 FR 40859, 40864, July 6, 2026). The timeline says so beside the
+ *     March 31, 2027 date, and says that arriving before that date does not change it.
  */
 
 export const metadata: Metadata = {
@@ -226,7 +230,10 @@ export default function CogProMigrationPage() {
                   published December 21, 2026 moved that to March 31, 2027 at
                   FSA county offices (a state agency may close earlier). The
                   program reimburses up to 75% of your certification costs,
-                  capped at $750 per scope.
+                  capped at $750 per scope. Payments are first come, first
+                  served until the available funds are spent. An application
+                  received after the funds are spent is not paid, even if it
+                  arrives before March 31, 2027, so apply early.
                 </li>
                 <li>
                   <strong className="text-foreground">January–March</strong>:
